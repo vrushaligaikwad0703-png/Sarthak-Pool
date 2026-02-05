@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarthak Crystal Pools | Premium Pool Services</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@800;900&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="water-drop">
+                <div class="drop"></div>
+                <div class="drop"></div>
+                <div class="drop"></div>
+                <div class="drop"></div>
+                <div class="drop"></div>
+            </div>
+            <p>Loading Crystal Clear Experience...</p>
+        </div>
+    </div>
+
+    <!-- Floating Particles -->
+    <div class="floating-particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <div class="logo-img">
+                    <img src="assets/logo.png" alt="Sarthak Crystal Pools Logo">
+                </div>
+                <div class="logo-text">
+                    <span class="logo-main">Sarthak</span>
+                    <span class="logo-sub">Crystal Pools</span>
+                </div>
+            </a>
+            
+            <div class="nav-toggle" id="navToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active" data-text="Home">Home</a></li>
+                <li><a href="#services" class="nav-link" data-text="Services">Services</a></li>
+                <li><a href="#about" class="nav-link" data-text="About">About Us</a></li>
+                <li><a href="#gallery" class="nav-link" data-text="Gallery">Gallery</a></li>
+                <li><a href="#testimonials" class="nav-link" data-text="Reviews">Reviews</a></li>
+                <li><a href="#contact" class="nav-link" data-text="Contact">Contact</a></li>
+                <li><a href="#" class="btn btn-sparkle">Get Quote</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80')"></div>
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1531685250784-7569952593d2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80')"></div>
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1598940603846-a1edd0ef2574?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1035&q=80')"></div>
+        </div>
+        
+        <div class="hero-overlay">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="title-line">Experience The</span>
+                        <span class="title-line">
+                            <span class="word-swapper">
+                                <span class="word active">Crystal</span>
+                                <span class="word">Sparkling</span>
+                                <span class="word">Pristine</span>
+                                <span class="word">Perfect</span>
+                            </span>
+                            Clear
+                        </span>
+                        <span class="title-line">Difference</span>
+                    </h1>
+                    <p class="hero-subtitle animate__animated animate__fadeInUp">Professional pool maintenance, renovation, and installation services that transform your pool into a crystal-clear oasis.</p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-sparkle btn-large">
+                            <span>Book Service Now</span>
+                            <i class="fas fa-chevron-right"></i>
+                        </a>
+                        <a href="#services" class="btn btn-outline btn-large">
+                            <span>Explore Services</span>
+                            <i class="fas fa-water"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <h3 class="counter" data-target="5">0</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat">
+                            <h3 class="counter" data-target="50+">0</h3>
+                            <p>Happy Customers</p>
+                        </div>
+                        <div class="stat">
+                            <h3 class="counter" data-target="200">0</h3>
+                            <p>Pools Serviced</p>
+                        </div>
+                        <div class="stat">
+                            <h3 class="counter" data-target="24">0</h3>
+                            <p>Hour Service</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="water-wave"></div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <div class="arrow">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">Our Services</div>
+                <h2 class="section-title">Premium Pool <span class="highlight">Solutions</span></h2>
+                <p class="section-description">We offer comprehensive pool services using cutting-edge technology and eco-friendly products.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <div class="icon-circle">
+                            <i class="fas fa-pump-soap"></i>
+                        </div>
+                        <div class="icon-pulse"></div>
+                    </div>
+                    <h3>Regular Cleaning</h3>
+                    <p>Weekly or monthly cleaning with eco-friendly products, skimming, vacuuming, and tile cleaning.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Chemical Balancing</li>
+                        <li><i class="fas fa-check"></i> Debris Removal</li>
+                        <li><i class="fas fa-check"></i> Filter Cleaning</li>
+                    </ul>
+                    <a href="#" class="service-link">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <div class="service-glow"></div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <div class="icon-circle">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <div class="icon-pulse"></div>
+                    </div>
+                    <h3>Equipment Repair</h3>
+                    <p>Expert repair of pumps, filters, heaters, and automation systems with warranty.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Pump Repair</li>
+                        <li><i class="fas fa-check"></i> Filter Maintenance</li>
+                        <li><i class="fas fa-check"></i> Heater Service</li>
+                    </ul>
+                    <a href="#" class="service-link">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <div class="service-glow"></div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <div class="icon-circle">
+                            <i class="fas fa-paint-roller"></i>
+                        </div>
+                        <div class="icon-pulse"></div>
+                    </div>
+                    <h3>Pool Renovation</h3>
+                    <p>Complete remodeling, resurfacing, tile replacement, and modern deck upgrades.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Resurfacing</li>
+                        <li><i class="fas fa-check"></i> Tile Replacement</li>
+                        <li><i class="fas fa-check"></i> Deck Upgrade</li>
+                    </ul>
+                    <a href="#" class="service-link">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <div class="service-glow"></div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <div class="icon-circle">
+                            <i class="fas fa-swimming-pool"></i>
+                        </div>
+                        <div class="icon-pulse"></div>
+                    </div>
+                    <h3>New Installation</h3>
+                    <p>Custom-designed pools with smart technology, lighting, and energy-efficient systems.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Custom Design</li>
+                        <li><i class="fas fa-check"></i> Smart Technology</li>
+                        <li><i class="fas fa-check"></i> Energy Efficient</li>
+                    </ul>
+                    <a href="#" class="service-link">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <div class="service-glow"></div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="water-bubbles">
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="section-tag">About Us</div>
+                    <h2 class="section-title">Why Choose <span class="highlight">Sarthak Crystal Pools</span></h2>
+                    <p>With over 15 years of excellence, we've transformed thousands of pools into crystal clear paradises. Our commitment to quality and customer satisfaction sets us apart.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Award Winning Service</h4>
+                                <p>Recognized as "Best Pool Service" for 5 consecutive years.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-user-shield"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Certified Professionals</h4>
+                                <p>All technicians are licensed, insured, and background-checked.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Eco-Friendly Solutions</h4>
+                                <p>Using environmentally safe products and water-saving techniques.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-cta">
+                        <a href="#contact" class="btn btn-sparkle">
+                            <span>Get Free Consultation</span>
+                            <i class="fas fa-calendar-check"></i>
+                        </a>
+                        <a href="tel:+15551234567" class="btn btn-outline">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>Call Now: +1 (555) 123-4567</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Professional Pool Service">
+                        <div class="image-badge">
+                            <div class="badge-content">
+                                <h4>15+</h4>
+                                <p>Years Experience</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="floating-element el1"></div>
+                    <div class="floating-element el2"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">Our Work</div>
+                <h2 class="section-title">Transformation <span class="highlight">Gallery</span></h2>
+                <p class="section-description">See the stunning before-and-after results of our pool renovation projects.</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=870&q=80" alt="Pool Cleaning">
+                        <div class="image-overlay">
+                            <div class="overlay-content">
+                                <h4>Complete Pool Makeover</h4>
+                                <p>Resurfacing & Tile Replacement</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1598940603846-a1edd0ef2574?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1035&q=80" alt="Pool Installation">
+                        <div class="image-overlay">
+                            <div class="overlay-content">
+                                <h4>New Infinity Pool</h4>
+                                <p>Custom Design & Installation</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1600289031464-74d374b64991?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Pool Renovation">
+                        <div class="image-overlay">
+                            <div class="overlay-content">
+                                <h4>Backyard Oasis</h4>
+                                <p>Complete Landscape & Pool Renovation</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Commercial Pool">
+                        <div class="image-overlay">
+                            <div class="overlay-content">
+                                <h4>Resort Pool Maintenance</h4>
+                                <p>Commercial Pool Service</p>
+                                <button class="view-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">Testimonials</div>
+                <h2 class="section-title">What Our <span class="highlight">Clients Say</span></h2>
+                <p class="section-description">Hear from our satisfied customers about their experience with Sarthak Crystal Pools.</p>
+            </div>
+            
+            <div class="testimonial-slider">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <p class="testimonial-text">"Sarthak Crystal Pools transformed our old, murky pool into a sparkling oasis. Their attention to detail and professional service exceeded our expectations!"</p>
+                            <div class="testimonial-author">
+                                <h4>Rajesh Sharma</h4>
+                                <p>Residential Client</p>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <p class="testimonial-text">"The pool renovation team did an amazing job. Our pool looks brand new and the installation was completed ahead of schedule. Highly recommended!"</p>
+                            <div class="testimonial-author">
+                                <h4>Priya Patel</h4>
+                                <p>Commercial Client</p>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <p class="testimonial-text">"Regular maintenance service is prompt and thorough. The water is always crystal clear and the technicians are polite and professional."</p>
+                            <div class="testimonial-author">
+                                <h4>Amit Verma</h4>
+                                <p>Monthly Maintenance Client</p>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="slider-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button class="slider-btn next-btn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-form-container">
+                    <div class="section-header">
+                        <div class="section-tag">Contact Us</div>
+                        <h2 class="section-title">Get Your <span class="highlight">Free Quote</span></h2>
+                        <p class="section-description">Fill out the form below and we'll get back to you within 24 hours.</p>
+                    </div>
+                    
+                    <form class="contact-form" id="quoteForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="name" required>
+                                <label for="name">Your Name</label>
+                                <div class="underline"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <input type="email" id="email" required>
+                                <label for="email">Email Address</label>
+                                <div class="underline"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="tel" id="phone" required>
+                                <label for="phone">Phone Number</label>
+                                <div class="underline"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <select id="service" required>
+                                    <option value="" disabled selected></option>
+                                    <option value="cleaning">Regular Cleaning</option>
+                                    <option value="repair">Equipment Repair</option>
+                                    <option value="renovation">Pool Renovation</option>
+                                    <option value="installation">New Installation</option>
+                                    <option value="other">Other Service</option>
+                                </select>
+                                <label for="service" class="select-label">Select Service</label>
+                                <div class="underline"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" rows="4" required></textarea>
+                            <label for="message">Message / Additional Details</label>
+                            <div class="underline"></div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-sparkle btn-block">
+                            <span>Submit Request</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Our Location</h4>
+                            <p>123 Poolside Avenue, Waterfront City</p>
+                            <p>WC 12345, United States</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Contact Numbers</h4>
+                            <p>+1 (555) 123-4567</p>
+                            <p>Emergency: +1 (555) 987-6543</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Email Address</h4>
+                            <p>info@sarthakcrystalpools.com</p>
+                            <p>support@sarthakcrystalpools.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Working Hours</h4>
+                            <p>Mon-Fri: 8:00 AM - 8:00 PM</p>
+                            <p>Sat-Sun: 9:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-section">
+                        <h4>Follow Us</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <div class="logo-img">
+                            <img src="assets/logo.png" alt="Sarthak Crystal Pools Logo">
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-main">Sarthak</span>
+                            <span class="logo-sub">Crystal Pools</span>
+                        </div>
+                    </a>
+                    <p>Transforming ordinary pools into extraordinary crystal clear oases since 2008. Your satisfaction is our commitment.</p>
+                    <div class="footer-badge">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Licensed & Insured</span>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-services">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="#">Pool Cleaning</a></li>
+                        <li><a href="#">Equipment Repair</a></li>
+                        <li><a href="#">Pool Renovation</a></li>
+                        <li><a href="#">New Installation</a></li>
+                        <li><a href="#">Water Testing</a></li>
+                        <li><a href="#">Chemical Balancing</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe for pool maintenance tips and exclusive offers.</p>
+                    <form id="newsletterForm">
+                        <div class="input-group">
+                            <input type="email" placeholder="Enter your email" required>
+                            <button type="submit">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </form>
+                    <div class="payment-methods">
+                        <h5>We Accept</h5>
+                        <div class="payment-icons">
+                            <i class="fab fa-cc-visa"></i>
+                            <i class="fab fa-cc-mastercard"></i>
+                            <i class="fab fa-cc-amex"></i>
+                            <i class="fab fa-cc-paypal"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear">2023</span> Sarthak Crystal Pools. All rights reserved.</p>
+                <p>Designed with <i class="fas fa-heart"></i> for crystal clear experiences</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Water Ripple Effect -->
+    <div class="ripple-container" id="rippleContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
